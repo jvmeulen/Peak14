@@ -106,7 +106,7 @@ body {
 .nav-dropdown {
   display: none;
   position: absolute;
-  top: calc(100% + 12px);
+  top: 100%;
   left: 50%;
   transform: translateX(-50%);
   background: var(--navy-mid);
@@ -116,6 +116,17 @@ body {
   padding: 8px 0;
   z-index: 2000;
   box-shadow: 0 12px 32px rgba(0,0,0,0.5);
+  /* invisible padding bridges the gap between nav and dropdown */
+  margin-top: 0;
+}
+
+.nav-item::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  height: 12px;
 }
 
 .nav-item:hover .nav-dropdown,

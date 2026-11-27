@@ -40,9 +40,8 @@
   <section class="bio-section">
     <div class="bio-grid">
       <div class="bio-photo-col">
-        <div class="bio-photo-placeholder">
-          <span class="initials">TA</span>
-          <div class="photo-badge">Principal</div>
+        <div class="bio-photo-placeholder" style="padding:0;overflow:hidden;background:none;">
+          <img src="tony-anderson.jpg" alt="Tony Anderson" style="width:100%;height:100%;object-fit:cover;display:block;"/>
         </div>
         <a href="https://www.linkedin.com/in/tonydanderson" target="_blank" class="linkedin-btn">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
@@ -67,84 +66,6 @@
           <span class="tag">Remote Training</span>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- MAP SECTION -->
-  <section class="map-section">
-    <div class="section-label">Training Locations</div>
-    <h2 class="section-title">Where We've Trained</h2>
-    <p class="map-intro">Tony has delivered HCSS training across the United States and Canada. Hover any pin for details — and use the panel below to track upcoming locations.</p>
-
-    <div class="map-wrapper">
-      <div id="map-container">
-        <svg id="training-map" viewBox="0 0 960 600" xmlns="http://www.w3.org/2000/svg">
-          <!-- Map drawn by map.js -->
-        </svg>
-        <div id="map-tooltip" class="map-tooltip hidden"></div>
-      </div>
-      <div class="map-legend">
-        <div class="legend-item"><span class="pin-dot"></span> Training Location</div>
-        <div class="training-count">
-          <span id="location-count">0</span> locations tracked
-        </div>
-      </div>
-    </div>
-
-    <!-- EDITABLE TRAINING LIST -->
-    <div class="training-list-section">
-      <div class="training-list-header">
-        <h3>Training Schedule</h3>
-        <button class="btn-primary btn-sm" id="add-location-btn">+ Add Location</button>
-      </div>
-
-      <!-- Add Form (hidden by default) -->
-      <div id="add-form" class="add-form hidden">
-        <h4>Add Training Location</h4>
-        <div class="form-row">
-          <div class="form-group">
-            <label>City</label>
-            <input type="text" id="form-city" placeholder="e.g. Loveland" />
-          </div>
-          <div class="form-group">
-            <label>State / Province</label>
-            <input type="text" id="form-state" placeholder="e.g. CO" />
-          </div>
-          <div class="form-group">
-            <label>Country</label>
-            <select id="form-country">
-              <option value="US">United States</option>
-              <option value="CA">Canada</option>
-            </select>
-          </div>
-        </div>
-        <div class="form-row">
-          <div class="form-group">
-            <label>Date</label>
-            <input type="text" id="form-date" placeholder="e.g. June 2026" />
-          </div>
-          <div class="form-group">
-            <label>Training Type</label>
-            <select id="form-type">
-              <option value="HeavyBid">HeavyBid</option>
-              <option value="HeavyJob">HeavyJob</option>
-              <option value="HeavyBid + HeavyJob">HeavyBid + HeavyJob</option>
-              <option value="Executive Consulting">Executive Consulting</option>
-              <option value="Workshop">Workshop</option>
-            </select>
-          </div>
-          <div class="form-group form-group-wide">
-            <label>Notes (optional)</label>
-            <input type="text" id="form-notes" placeholder="e.g. 3-day intensive" />
-          </div>
-        </div>
-        <div class="form-actions">
-          <button class="btn-primary btn-sm" id="save-location-btn">Save Location</button>
-          <button class="btn-ghost btn-sm" id="cancel-add-btn">Cancel</button>
-        </div>
-      </div>
-
-      <div id="training-cards" class="training-cards"></div>
     </div>
   </section>
 
@@ -174,6 +95,5 @@
   </footer>
 
   <script src="nav.js"></script>
-  <script src="map.js"></script>
 </body>
 </html>

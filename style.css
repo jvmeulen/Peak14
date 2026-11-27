@@ -100,6 +100,138 @@ body {
   transition: all 0.3s;
 }
 
+/* ===== NAV DROPDOWN ===== */
+.nav-item { position: relative; }
+
+.nav-dropdown {
+  display: none;
+  position: absolute;
+  top: calc(100% + 12px);
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--navy-mid);
+  border: 1px solid rgba(255,103,0,0.25);
+  border-top: 2px solid var(--orange);
+  min-width: 220px;
+  padding: 8px 0;
+  z-index: 2000;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.5);
+}
+
+.nav-item:hover .nav-dropdown,
+.nav-dropdown:hover { display: block; }
+
+.nav-dropdown a {
+  display: block;
+  padding: 11px 20px;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  color: rgba(255,255,255,0.85);
+  text-decoration: none;
+  transition: color 0.15s, background 0.15s;
+  white-space: nowrap;
+  border-bottom: none;
+}
+.nav-dropdown a::after { display: none; }
+.nav-dropdown a:hover { color: var(--orange); background: rgba(255,103,0,0.08); }
+
+.nav-has-dropdown > a::after { display: none !important; }
+.nav-has-dropdown > a .nav-caret {
+  display: inline-block;
+  margin-left: 5px;
+  font-size: 0.65em;
+  vertical-align: middle;
+  transition: transform 0.2s;
+}
+.nav-item:hover .nav-caret { transform: rotate(180deg); }
+
+/* ===== SERVICES HUB ===== */
+.svc-hub {
+  padding: 80px 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.svc-hub-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  margin-top: 48px;
+}
+
+.svc-hub-card {
+  background: var(--navy-mid);
+  border: 1px solid rgba(255,103,0,0.15);
+  padding: 40px 32px 36px;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.2s, transform 0.2s;
+  position: relative;
+  overflow: hidden;
+}
+.svc-hub-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: var(--orange);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s;
+}
+.svc-hub-card:hover { border-color: rgba(255,103,0,0.4); transform: translateY(-4px); }
+.svc-hub-card:hover::before { transform: scaleX(1); }
+
+.svc-hub-icon {
+  width: 52px; height: 52px;
+  background: rgba(255,103,0,0.1);
+  border: 1px solid rgba(255,103,0,0.3);
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 24px;
+  color: var(--orange);
+}
+
+.svc-hub-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--white);
+  margin-bottom: 12px;
+}
+
+.svc-hub-card .svc-hub-lead {
+  color: rgba(255,255,255,0.65);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.svc-hub-bullets {
+  list-style: none;
+  margin-bottom: 28px;
+  flex: 1;
+}
+.svc-hub-bullets li {
+  padding: 6px 0;
+  color: rgba(255,255,255,0.75);
+  font-size: 0.9rem;
+  display: flex;
+  gap: 10px;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+.svc-hub-bullets li::before {
+  content: '→';
+  color: var(--orange);
+  flex-shrink: 0;
+}
+
+@media (max-width: 900px) {
+  .svc-hub-grid { grid-template-columns: 1fr; }
+  .svc-hub { padding: 60px 24px; }
+}
+
 /* ===== BUTTONS ===== */
 .btn-primary {
   display: inline-block;

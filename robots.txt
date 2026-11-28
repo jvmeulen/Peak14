@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.peak14consulting.com/sitemap.xml

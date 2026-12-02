@@ -1320,6 +1320,22 @@ body {
 /* ===== HIDDEN UTIL ===== */
 .hidden { display: none !important; }
 
+/* ===== FORM PRIVACY NOTE ===== */
+.form-privacy-note {
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.4);
+  margin-top: 12px;
+  text-align: center;
+  line-height: 1.5;
+}
+.form-privacy-note a {
+  color: rgba(255,255,255,0.6);
+  text-decoration: underline;
+}
+.form-privacy-note a:hover {
+  color: var(--orange);
+}
+
 /* ===== RESPONSIVE ===== */
 @media (max-width: 1024px) {
   .svc-section-inner { grid-template-columns: 1fr; gap: 32px; }
